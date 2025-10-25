@@ -1,0 +1,22 @@
+{
+  "name": "pulse-biorhythm-tracker-functions",
+  "version": "1.0.0",
+  "description": "Firebase Cloud Functions for Pulse – The BioRhythm Tracker",
+  "main": "src/index.js",
+  "scripts": {
+    "build": "tsc",
+    "serve": "firebase emulators:start",
+    "deploy": "firebase deploy --only functions"
+  },
+  "dependencies": {
+    "firebase-admin": "^10.0.0",
+    "firebase-functions": "^3.14.1"
+  },
+  "devDependencies": {
+    "typescript": "^4.5.4"
+  },
+  "engines": {
+    "node": "14"
+  },
+  "private": true
+}
